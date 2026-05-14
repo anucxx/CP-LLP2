@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Cleopatra LLP"
+version = "1.0.0"
+id = "artifacts/cleopatra-llp"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22160
+
+[services.development]
+run = "pnpm --filter @workspace/cleopatra-llp run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/cleopatra-llp", "run", "build" ]
+publicDir = "artifacts/cleopatra-llp/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22160"
+BASE_PATH = "/"

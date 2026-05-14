@@ -1,0 +1,74 @@
+Act as an expert web designer and developer. Create a modern, responsive single-page website for a "sustainable sewage treatment solutions and high quality road building projects company" called [Cleopatra LLP]. The website should include
+
+Privacy policy page
+a horizontal bar section, services section, testimonials, and a contact form.
+about us
+Services
+Contact us - email, office address (germany Paderborn), google maps, multiple language support 
+Partners- private 
+Portfolio
+Certification 
+Jobs/ careers scoop 
+Team expertise 
+CEO page 
+Review page
+Use a [color scheme, e.g., blue, off white and touch of royal green] color palette and include sample content.
+
+    What is the main goal of the website
+-Generate leads
+-Build credibility
+-Showcase projects
+-Provide service information
+-Recruitment/careers
+-Online inquiries/contact
+-2 languages (German and English ) [two flags — 1 German flag for DE language and 1 English flag for EN language]
+
+Contact form 
+
+Make it like this website with road maps and industrial designs
+Something like this website- https://hexagon.com/ 
+
+
+ 
+We are Cleopatra LLP, a leading company specializing in sustainable sewage treatment solutions and high-quality road building projects. With years of expertise, we deliver eco-friendly wastewater management systems, advanced treatment plants, and durable infrastructure for roads, highways, and urban developments. 
+Our mission is to build resilient communities through innovative engineering and environmental responsibility.
+ 
+Key Requirements for the Website: [ display should be ecosystem management + carbon footprint] 
+• Homepage: Hero section with tagline "Engineering Tomorrow's Infrastructure – Sewage Treatment & Road Building Excellence." Include services overview, recent projects slider, and call-to-action (CTA) buttons for "Contact Us" and "View Projects."
+• Services Pages:
+• Sewage Treatment: Cover biological treatment, membrane filtration, sludge management, and custom plants.
+• Road Building: Detail asphalt paving, concrete roads, bridge construction, and maintenance services.
+• Video Pages: host short service explainers (60–90s), safety & method demos, client testimonials, and 2–3 in depth project documentaries (3–6 min). Provide transcripts for SEO and accessibility. Use lazy loading, streaming (HLS) or third party host (Vimeo Pro / YouTube unlisted) depending on bandwidth/privacy.
+ 
+• Careers / Culture (video-first): short clips showing teams, safety culture, training, and CSR work. Include an Instagram / LinkedIn feed integration for recent media.
+ 
+• Careers / Culture (video-first): short clips showing teams, safety culture, training, and CSR work. Include an Instagram / LinkedIn feed integration for recent media.
+ 
+• Mobile-first: ensure all media players and sliders work on touch, with low‑bandwidth fallbacks (image or poster frame) and adaptive streaming for video.
+ 
+• About Us: Company history, team bios, certifications (e.g., ISO, environmental standards), and sustainability commitments.
+• Projects Portfolio: Gallery with 6-8 case studies, including before/ after photos, client testimonials, and metrics (e.g., "Treated 1M liters/day for City X").
+• Contact/Blog: Inquiry form, office locations, and news on industry trends.
+• Design & Tech:
+• Modern, clean design with earth tones (greens, blues, grays) to reflect sustainability and construction.
+• Fully bilingual: English/ German language switcher (top navigation).
+• Mobile-responsive, SEO-optimized (keywords: sewage treatment, road construction, wastewater solutions, Germany/ Europe).
+• Integrate Google Maps for projects, contact form with CAPTCHA, and analytics.
+• Timeline & Budget: Launch in 6-8 weeks; please quote based on these specs.
+ 
+Example multimedia sitemap (short)
+/ (homepage + hero video)
+/projects (filterable)
+/projects/[slug] (gallery, video, before/after, KPIs)
+/multimedia (central gallery)
+/map (interactive)
+/insights (blog + video posts)
+/downloads (datasheets, tenders)
+/careers (video + apply)
+/contact
+ 
+Please review and provide a proposal with wireframes and timeline. Looking forward to your input!
+ 
+Generate all the video/photographs from AI 
+Make different pages for all the navigation (multiple page website) 
+Should not be a single page website 
